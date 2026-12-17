@@ -1,0 +1,9 @@
+# Archivos locales y privados (no publicar)
+.env
+.env.*
+!.env.example
+**/datos-privados/
+**/material-curso-privado/
+**/~$*
+.DS_Store
+Thumbs.db
